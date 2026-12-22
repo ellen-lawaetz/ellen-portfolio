@@ -652,6 +652,38 @@
   @media (max-width:760px){
     .brand-logo-img{width:48px; height:48px; border-radius:12px;}
   }
+
+  .status-pill{
+    display:inline-flex; align-items:center; gap:10px; padding:10px 20px 10px 14px;
+    border-radius:999px; background:var(--paper); border:1px solid var(--line);
+    box-shadow:0 10px 24px -10px rgba(34,29,24,0.25);
+    font-family:'Fraunces', serif; font-size:14px; color:var(--ink); margin-bottom:20px;
+  }
+  .status-dot{
+    width:16px; height:16px; border-radius:50%; background:#e1d2c5;
+    display:inline-flex; align-items:center; justify-content:center; flex:none;
+  }
+  .status-dot::after{content:""; width:8px; height:8px; border-radius:50%; background:#b4906f;}
+  @media (max-width:640px){
+    .status-pill{font-size:12.5px; padding:8px 16px 8px 12px;}
+  }
+
+  nav.links{gap:28px !important;}
+  .nav-cta{
+    display:inline-flex; align-items:center; justify-content:center; white-space:nowrap;
+    padding:9px 18px; border-radius:999px; font-family:'Fraunces', serif; font-weight:700; font-size:12.5px;
+    color:#fff; background:linear-gradient(180deg, #dba3ac, #c17f8b); border:none; cursor:pointer;
+    box-shadow:0 3px 0 #a85f6c, 0 8px 16px -4px rgba(174,106,119,0.5);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .nav-cta:hover{transform:translateY(-1px); box-shadow:0 4px 0 #a85f6c, 0 10px 20px -4px rgba(174,106,119,0.55);}
+  .nav-cta:active{transform:translateY(1px); box-shadow:0 1px 0 #a85f6c, 0 4px 10px -2px rgba(174,106,119,0.4);}
+  @media (max-width:860px){
+    .nav-cta{padding:7px 14px; font-size:11px;}
+  }
+  @media (max-width:640px){
+    .nav-cta{display:none;}
+  }
 </style>
 </head>
 <body>
@@ -668,6 +700,7 @@
       <a href="#kontakt" data-i18n data-da="Kontakt" data-en="Contact">Kontakt</a>
     </nav>
     <div class="nav-right">
+      <a href="#kontakt" class="nav-cta" data-i18n data-da="Lad os arbejde sammen" data-en="Let’s work together">Lad os arbejde sammen</a>
       <div class="lang-toggle">
         <button type="button" data-set-lang="da" class="active">DA</button>
         <span class="sep">/</span>
@@ -686,6 +719,7 @@
     <source src="collab_videos/FORSIDE.mp4" type="video/mp4">
   </video>
   <div class="wrap hero-inner">
+    <div class="status-pill"><span class="status-dot"></span><span data-i18n data-da="Åben for samarbejder · Q4 2026 og frem" data-en="Open for collabs · Q4 2026 and forward">Åben for samarbejder · Q4 2026 og frem</span></div>
     <div class="eyebrow" data-i18n data-da="CONTENT CREATOR · AARHUS, DANMARK" data-en="CONTENT CREATOR · AARHUS, DENMARK">CONTENT CREATOR · AARHUS, DANMARK</div>
     <h1>Ellen Lawaetz</h1>
     <p class="lede" data-i18n
